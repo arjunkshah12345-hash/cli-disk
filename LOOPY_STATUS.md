@@ -4,7 +4,7 @@
 
 **Tagline:** Find wasted space
 
-**Turn:** 1
+**Turn:** 2
 
 **Linear:** https://linear.app/dihsign/project/disk-space-analyzer-9d336f416e06
 
@@ -34,11 +34,11 @@
 - .git/info/exclude
 - .git/logs/HEAD
 - .git/logs/refs/heads/loopy/turn-1
+- .git/logs/refs/heads/loopy/turn-2
 - .git/logs/refs/remotes/origin/loopy/turn-1
+- .git/logs/refs/remotes/origin/loopy/turn-2
 - .git/objects/22/9a1a3ce7535064bed1b848ba2ab7e910c63a13
+- .git/objects/25/d92cb365a0a58c7bb7d3adbcdf3ff8aa85f851
 - .git/objects/27/98c4c584bb1e9263f69c0b9691aab2d1452c10
+- .git/objects/29/ff0c5868b70e10fd7381793a12c9abc4dbf902
 - .git/objects/5b/28f2b003dca6f83fe0b1f5c712277910034e37
-- .git/objects/7e/7b41f227ecb61e7677d630792fe38fd78d9489
-- .git/objects/83/8d4692be5fceeefd581eb4ea48a5b7d40cb3a8
-- .git/objects/8f/674e7f668b35a1211565f3313f68230d4e63d5
-- .git/objects/93/f29fde7a5f3be7a8f3bc5d2518ad51de8967a2
